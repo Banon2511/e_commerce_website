@@ -1,0 +1,68 @@
+[
+    {
+        "id": 1,
+        "name": {
+            "fr": "Mlahfa Bordeaux",
+            "ar": "ملحفة بوردو"
+        },
+        "price": 45000,
+        "category": "women",
+        "image": "/images/product-1.jpg",
+        "status": "available"
+    },
+    {
+        "id": 2,
+        "name": {
+            "fr": "Deraa Classique",
+            "ar": "دراعة كلاسيكية"
+        },
+        "price": 38000,
+        "category": "men",
+        "image": "/images/product-2.jpg",
+        "status": "available"
+    },
+    {
+        "id": 3,
+        "name": {
+            "fr": "Boubou Or",
+            "ar": "بوبو ذهبي"
+        },
+        "price": 52000,
+        "category": "women",
+        "image": "/images/product-3.jpg",
+        "status": "available"
+    },
+    {
+        "id": 4,
+        "name": {
+            "fr": "Deraa Premium",
+            "ar": "دراعة بريميوم"
+        },
+        "price": 55000,
+        "category": "men",
+        "image": "/images/product-4.jpg",
+        "status": "out_of_stock"
+    },
+    {
+        "id": 5,
+        "name": {
+            "fr": "Ensemble Enfant",
+            "ar": "طقم أطفال"
+        },
+        "price": 28000,
+        "category": "children",
+        "image": "/images/product-5.jpg",
+        "status": "available"
+    },
+    {
+        "id": 6,
+        "name": {
+            "fr": "Mlahfa Ivoire",
+            "ar": "ملحفة عاجية"
+        },
+        "price": 48000,
+        "category": "women",
+        "image": "/images/product-6.jpg",
+        "status": "available"
+    }
+]
